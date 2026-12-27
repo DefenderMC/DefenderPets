@@ -1,0 +1,23 @@
+name: DefenderPets
+version: '2.0.1'
+main: smp.defender.pets.DefenderPets
+bootstrapper: smp.defender.pets.Bootstrap
+api-version: '1.21'
+description: 'A ball, a bed, a bowl and a lot more life for your dog'
+dependencies:
+  server:
+    packetevents:
+      load: BEFORE
+      required: false
+      join-classpath: true
+    DefenderTrain:
+      load: BEFORE
+      required: false
+      join-classpath: false
+    DefenderLift:
+      load: BEFORE
+      required: false
+      join-classpath: false
+permissions:
+  defenderpets.admin:
+    default: op

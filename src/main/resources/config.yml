@@ -1,0 +1,39 @@
+# DefenderPets. After a change: /pets reload. Only "wild-wolves" and "biomes" need a restart.
+
+# Wild wolves can have the new fur too. The wolves of the game stay as well, about half and half.
+wild-wolves: true
+# Where they live. Names of the game's biomes. No fur in "minecraft:taiga": the normal grey wolf would be gone there.
+biomes:
+  husky: [snowy_taiga, grove]
+  golden: [forest, savanna_plateau]
+  dachshund: []
+  shepherd: [forest, wooded_badlands]
+  black: [old_growth_pine_taiga, old_growth_spruce_taiga]
+
+# How dogs sleep: low (lying down), curl (sitting low with the head down) or sit
+sleep: low
+# At night, dogs that you told to sit go to a bed near them too. In the morning they go back and sit again.
+sitting-dogs-sleep: true
+# How far a dog walks to its bed or bowl, in blocks
+bed-distance: 24
+bowl-distance: 16
+
+# How far a dog sees the ball
+fetch-distance: 32
+# Dogs with the fur of a real kind get the body of that kind. false: all look like wolves
+real-dogs: true
+# How big these dogs and their puppies are: 1 is the size of version 2.0.0, 0.85 is 15 % smaller (0.5 to 1.3). /pets reload shows it at once
+dog-size: 0.85
+# How often these dogs play, dig, roll or run around by themselves: never, sometimes (every 2 to 5 minutes) or often (for a test).
+# off: they also don't greet, beg, bark at monsters or walk beside you
+own-ideas: sometimes
+# How many balls of one player can be outside at once (1 to 5). With one more, the oldest goes back into their pocket
+balls: 2
+# How many treats until a dog knows a trick
+treats: 3
+# The whistle also brings dogs whose land is not loaded (same world only, never dogs that sit)
+whistle-far: true
+# How many of your dogs come along on the train or in the lift
+riding-dogs: 3
+# Can everybody pet every dog, or only their own?
+pet-all-dogs: true
